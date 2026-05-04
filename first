@@ -1,0 +1,4 @@
+ctrl+shift+enter=run all
+getwd()=show the working directory      setwd()=change it
+load(" ")=read a working directory to our conversation
+路径需要正斜杠/
