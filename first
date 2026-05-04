@@ -1,5 +1,23 @@
-ctrl+shift+enter=run all
-getwd()=show the working directory      setwd()=change it
+~~introduction
+                                                                ctrl+shift+enter=run all
+getwd()=show the working directory
+setwd()=change it
 load(" ")=read a working directory to our conversation
-路径需要正斜杠/
-package 可以从CRAN网站下载
+                                                                path/
+install.package("")  update.package("")
+                                                                tidyverse package (including tidyr\ggplot2...)
+library()
+
+~~creat dataset and structre
+~vector
+a<-c(1,2,3)
+b<-c(TRUE,FALSE)
+d<-c("hello")
+~matrix
+mymatrix<-matrix(vector,nrow=number_of_rows,ncol=number_of_columns,byrow=logical_value,dimnames=list(char_vector_rownames,char_vector_colnames))
+firstmatrix<-matrix(1:20,nrow=5,ncol=4,byrow=TRUE#按行填充,dimnames=list(rnames,cnames))
+~data.frame
+mydata<-data.frame(col1,col2,col3,...)
+~import data
+导入文本文件my<-read.table(file,header=TRUE是在第一行包含了变量名,sep=" "用 分隔数据,)
+导入Excel数据install.package("readxl") library(readxl) read_excel(file,n) 参阅help(read_excel)
